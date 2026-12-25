@@ -1,8 +1,8 @@
 {
- "code": 13,
- "name": "2.2",
- "file": "Inkleaf-2.2.apk",
- "size": 3569252,
- "sha256": "7af933d74add21ece660ceadb6b681f0af6678ac9d8edb666087670dba8191fb",
- "news": "Personal exams now frames Prelims questions the way UPSC does, learned from its papers of 2013 to 2026, with or without AI. You can also take UPSC's own past papers offline. Sources are read faster and covered more fully. The prompt option is gone, and a submitted paper opens only in Tests."
+ "code": 14,
+ "name": "2.3",
+ "file": "Inkleaf-2.3.apk",
+ "size": 3610935,
+ "sha256": "656125aeb8fe63992db65895e3f8f4fc0de65a84390da138a8f56dd92efa8831",
+ "news": "Questions made on the device are new: one theme each, many more forms, causes and cases instead of dates. Questions from your own notes stand on their own. Use your own Claude account to write a set, without a key, and bring it in with a tap."
 }
