@@ -1,8 +1,8 @@
 {
- "code": 6,
- "name": "1.5",
- "file": "Inkleaf-1.5.apk",
- "size": 2437590,
- "sha256": "a1bceb7d228a7672cee65e1a5dc075f45b7a73c7f2bca1aa606c8a7e1d5a7410",
- "news": "• Inkleaf now tells you when an update has finished"
+ "code": 7,
+ "name": "1.6",
+ "file": "Inkleaf-1.6.apk",
+ "size": 2460586,
+ "sha256": "f00e69989ca8497a03d7edfdb7107e87032ac1b2c1b1a7a5920f2ddc45d794e1",
+ "news": "Current affairs: tap the newspaper icon, type a topic, and get matching headlines with links from 17 sources, including Drishti, Vision, Shankar and Civilsdaily. Free, no AI needed. You can choose sources, add your own, and pick an AI for a summary if you like. Links in notes can now be tapped."
 }
