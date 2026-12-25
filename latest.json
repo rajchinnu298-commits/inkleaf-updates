@@ -1,8 +1,8 @@
 {
- "code": 8,
- "name": "1.7",
- "file": "Inkleaf-1.7.apk",
- "size": 3010131,
- "sha256": "456db06b65e8cc44216e25f64e1b71502a282923c4012bd5e8c9b5b00e21fe0a",
- "news": "Short Notes is now a tool in Inkleaf, in your page colours. Today's releases: a feed of new entries from every source, to pick, copy or add to notes, and read inside the app (PIB in English). Folders have sections, and you can move, copy or delete many notes at once. Choose your toolbar tools, with page settings on it. Mind maps open in your page colours. Also a profile login on this device and a tour of features."
+ "code": 9,
+ "name": "1.8",
+ "file": "Inkleaf-1.8.apk",
+ "size": 3120968,
+ "sha256": "0b77419369146342f1048fbb3e96f940bba42fc86bf382fa3d96af627bffad40",
+ "news": "One place to prepare: the new Study button takes a note to its key points, mind map, UPSC-pattern questions and current affairs. The UPSC Concept Clarity Tracker is built in, with your notes and short notes as sources, full papers of 100 and 80, and sets that reach the number you ask for. Split screen: a note beside its map, short notes or the tracker. Short Notes fills the whole tablet and stays up to date with your notes. One simple choice of AI for every tool. Large notes and PDFs open and save much faster."
 }
