@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "2.1",
- "file": "Inkleaf-2.1.apk",
- "size": 3181964,
- "sha256": "91ad17fd63648a5587d1fbac62e02a7b1b480a1878b54e22ca74607831fad45f",
- "news": "Mains has the prompt option too: a prompt for the day's questions, and one to have your answer scored, for use in any AI app without a key."
+ "code": 13,
+ "name": "2.2",
+ "file": "Inkleaf-2.2.apk",
+ "size": 3569252,
+ "sha256": "7af933d74add21ece660ceadb6b681f0af6678ac9d8edb666087670dba8191fb",
+ "news": "Personal exams now frames Prelims questions the way UPSC does, learned from its papers of 2013 to 2026, with or without AI. You can also take UPSC's own past papers offline. Sources are read faster and covered more fully. The prompt option is gone, and a submitted paper opens only in Tests."
 }
