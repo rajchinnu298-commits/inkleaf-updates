@@ -1,8 +1,8 @@
 {
- "code": 9,
- "name": "1.8",
- "file": "Inkleaf-1.8.apk",
- "size": 3120968,
- "sha256": "0b77419369146342f1048fbb3e96f940bba42fc86bf382fa3d96af627bffad40",
- "news": "One place to prepare: the new Study button takes a note to its key points, mind map, UPSC-pattern questions and current affairs. The UPSC Concept Clarity Tracker is built in, with your notes and short notes as sources, full papers of 100 and 80, and sets that reach the number you ask for. Split screen: a note beside its map, short notes or the tracker. Short Notes fills the whole tablet and stays up to date with your notes. One simple choice of AI for every tool. Large notes and PDFs open and save much faster."
+ "code": 10,
+ "name": "1.9",
+ "file": "Inkleaf-1.9.apk",
+ "size": 3149513,
+ "sha256": "6eea1f1e6efec5a1264f1500b4c1d37d316c010721f6ab4d8a6e74e08ccb964d",
+ "news": "Short Notes is now called Shortnotes, and the Concept Clarity Tracker is Personal Exams. An AI goes on working while you use another app, and tells you when it is ready. Current affairs has Today: the whole day's news sorted for the exam. Searching the sources finds much more. Notes and mind maps from a topic: with any AI, from your own notes, or with a prompt you copy, no key needed. Question prompts work without AI again. Notes and files go from Shortnotes to Personal Exams reliably."
 }
