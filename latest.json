@@ -1,8 +1,8 @@
 {
- "code": 5,
- "name": "1.4",
- "file": "Inkleaf-1.4.apk",
- "size": 2437470,
- "sha256": "7d0a8b5b685761750894c20b442d9e53c6f18a659101f48aa6bbbc40f808cc98",
- "news": "• Tap a mind map on a page to edit, move or delete it\n• Maps take on the page's own background\n• New maps go below your writing\n• Updates now arrive inside the app"
+ "code": 6,
+ "name": "1.5",
+ "file": "Inkleaf-1.5.apk",
+ "size": 2437590,
+ "sha256": "a1bceb7d228a7672cee65e1a5dc075f45b7a73c7f2bca1aa606c8a7e1d5a7410",
+ "news": "• Inkleaf now tells you when an update has finished"
 }
