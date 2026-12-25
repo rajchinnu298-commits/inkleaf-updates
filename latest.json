@@ -1,8 +1,8 @@
 {
- "code": 7,
- "name": "1.6",
- "file": "Inkleaf-1.6.apk",
- "size": 2460586,
- "sha256": "f00e69989ca8497a03d7edfdb7107e87032ac1b2c1b1a7a5920f2ddc45d794e1",
- "news": "Current affairs: tap the newspaper icon, type a topic, and get matching headlines with links from 17 sources, including Drishti, Vision, Shankar and Civilsdaily. Free, no AI needed. You can choose sources, add your own, and pick an AI for a summary if you like. Links in notes can now be tapped."
+ "code": 8,
+ "name": "1.7",
+ "file": "Inkleaf-1.7.apk",
+ "size": 3010131,
+ "sha256": "456db06b65e8cc44216e25f64e1b71502a282923c4012bd5e8c9b5b00e21fe0a",
+ "news": "Short Notes is now a tool in Inkleaf, in your page colours. Today's releases: a feed of new entries from every source, to pick, copy or add to notes, and read inside the app (PIB in English). Folders have sections, and you can move, copy or delete many notes at once. Choose your toolbar tools, with page settings on it. Mind maps open in your page colours. Also a profile login on this device and a tour of features."
 }
