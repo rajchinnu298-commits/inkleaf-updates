@@ -1,8 +1,8 @@
 {
- "code": 10,
- "name": "1.9",
- "file": "Inkleaf-1.9.apk",
- "size": 3149513,
- "sha256": "6eea1f1e6efec5a1264f1500b4c1d37d316c010721f6ab4d8a6e74e08ccb964d",
- "news": "Short Notes is now called Shortnotes, and the Concept Clarity Tracker is Personal Exams. An AI goes on working while you use another app, and tells you when it is ready. Current affairs has Today: the whole day's news sorted for the exam. Searching the sources finds much more. Notes and mind maps from a topic: with any AI, from your own notes, or with a prompt you copy, no key needed. Question prompts work without AI again. Notes and files go from Shortnotes to Personal Exams reliably."
+ "code": 11,
+ "name": "2.0",
+ "file": "Inkleaf-2.0.apk",
+ "size": 3181684,
+ "sha256": "f39f275e964eeda7c978ab350e1b67156995c1d45a8c1f3c05343666a30c13c4",
+ "news": "Personal Exams makes questions itself. Tap Generate and the set is there at once, without AI and without the internet: GS from your notes and from built-in facts, a full CSAT paper, and Mains. With an AI you get current affairs too, and if the AI fails or its allowance is used up, one tap makes the set on this device."
 }
