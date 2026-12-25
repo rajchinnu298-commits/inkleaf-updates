@@ -1,8 +1,8 @@
 {
- "code": 14,
- "name": "2.3",
- "file": "Inkleaf-2.3.apk",
- "size": 3610935,
- "sha256": "656125aeb8fe63992db65895e3f8f4fc0de65a84390da138a8f56dd92efa8831",
- "news": "Questions made on the device are new: one theme each, many more forms, causes and cases instead of dates. Questions from your own notes stand on their own. Use your own Claude account to write a set, without a key, and bring it in with a tap."
+ "code": 15,
+ "name": "2.4",
+ "file": "Inkleaf-2.4.apk",
+ "size": 3611083,
+ "sha256": "9e6a1bf915f75f07be064001ec37671b4883cfa31015c3f76fb158139d12c5c9",
+ "news": "Your Claude question maker opens beside Inkleaf in the tablet's split screen, from Personal Exams and from the split screen of a note."
 }
