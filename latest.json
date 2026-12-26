@@ -1,8 +1,8 @@
 {
- "code": 24,
- "name": "3.3",
- "file": "Inkleaf-3.3.apk",
- "size": 4311875,
- "sha256": "402c4ad70baf743cbc834178aa174bc512eb6404598ed9f8c000427581b0e59d",
- "news": "Turning the tablet: the page fills the screen again. In portrait the split screen puts the tool below, so your note keeps its full width. Also new since 3.1: Pocket Pages, and Current affairs in the split screen."
+ "code": 25,
+ "name": "3.4",
+ "file": "Inkleaf-3.4.apk",
+ "size": 4314215,
+ "sha256": "ba5140bdaa759dc6c0cadb301f81827cc27770a25ee93bbb4bf81ef8c483ccf0",
+ "news": "Put the tools in your own order: hold an icon at the top right until it lifts, then drag it. It works in the split screen's row of tools too."
 }
