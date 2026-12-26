@@ -1,8 +1,8 @@
 {
- "code": 20,
- "name": "2.9",
- "file": "Inkleaf-2.9.apk",
- "size": 3739310,
- "sha256": "393a991a1dd4b458cd1400fe0af589dba060ef9fbd7685a397a81fce20205827",
- "news": "Goals: main goals with a target date and a countdown on the first screen, and under them sub goals and mini goals of days, weeks or months, each with a priority. Also new since 2.7: TimeTrack as a tool, with tasks from Todoist, your calendars, Google Tasks or your notes."
+ "code": 21,
+ "name": "3.0",
+ "file": "Inkleaf-3.0.apk",
+ "size": 3754084,
+ "sha256": "d31f15d1aa2285508944183ad9ba0036adddaef9c7bcd242f6d4ba1543e92188",
+ "news": "TimeTrack has a new look: a dial for today's hours, your week at a glance, and a bar to get around. Keep your tracked hours in your own Google Drive: TimeTrack, Connections, Google Drive."
 }
