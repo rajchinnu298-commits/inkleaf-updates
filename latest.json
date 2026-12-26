@@ -1,8 +1,8 @@
 {
- "code": 21,
- "name": "3.0",
- "file": "Inkleaf-3.0.apk",
- "size": 3754084,
- "sha256": "d31f15d1aa2285508944183ad9ba0036adddaef9c7bcd242f6d4ba1543e92188",
- "news": "TimeTrack has a new look: a dial for today's hours, your week at a glance, and a bar to get around. Keep your tracked hours in your own Google Drive: TimeTrack, Connections, Google Drive."
+ "code": 22,
+ "name": "3.1",
+ "file": "Inkleaf-3.1.apk",
+ "size": 4058438,
+ "sha256": "a4cfd8c77321313cc5cd730c66768bfef12ab5a23a9369a6a57b9c159e2656c2",
+ "news": "Sign in with Google: notes, folders, maps, Shortnotes, Personal Exams, goals and tracked hours stay the same on all your devices. It needs a one-time setup, explained in Settings, Google account."
 }
