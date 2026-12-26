@@ -1,8 +1,8 @@
 {
- "code": 18,
- "name": "2.7",
- "file": "Inkleaf-2.7.apk",
- "size": 3661076,
- "sha256": "dc1b9408bebbdcc16526e6fadd69b66f52a61ad486b73ab0e2ee524fc7e578a9",
- "news": "The toolbar docks to any side of the screen without covering the page. Choose which tools float. Edit options appear beside selected text. AI keys now have a second lock in the device's security hardware. The lock screen shows Inkleaf's logo."
+ "code": 19,
+ "name": "2.8",
+ "file": "Inkleaf-2.8.apk",
+ "size": 3722542,
+ "sha256": "041234b2609fa134c81707cb1a887ed463e9a0ac830410bb8d9ce9c75c3de291",
+ "news": "TimeTrack is now a tool in Inkleaf, in your colours: hours, goals, plans and reports. Its tasks can come from Todoist, the calendars on your device (Google Calendar too), a calendar link, Google Tasks or the checklists in your notes."
 }
