@@ -1,8 +1,8 @@
 {
- "code": 26,
- "name": "3.5",
- "file": "Inkleaf-3.5.apk",
- "size": 4320835,
- "sha256": "338f1d56a854d42c066ac14f3c8c592ced61f7a6eea7e061ab104991ab4a3c4b",
- "news": "Mains in Personal Exams works again: you always get questions, with an AI or without, on any subject, topic or concept you choose. The row of tools now stays at the top of every tool, and Current affairs is a full screen."
+ "code": 27,
+ "name": "3.6",
+ "file": "Inkleaf-3.6.apk",
+ "size": 4392589,
+ "sha256": "d6da8aca33dcf1ea597265c6354251662d69f5233249bbe5b9be1f42598c8200",
+ "news": "Mains: 1,033 real UPSC questions, GS I to IV of 2013 to 2026, by year, paper and topic. Add your own answer to each question from a Word, PDF or text file, or as photos of your paper. Google Gemini can read your handwriting and score it."
 }
