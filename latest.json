@@ -1,8 +1,8 @@
 {
- "code": 16,
- "name": "2.5",
- "file": "Inkleaf-2.5.apk",
- "size": 3651152,
- "sha256": "65552e477998a08501a7dca6173bcd8aa0d9593fd311e558f62150308494b009",
- "news": "Mind maps have a list of their own and go to your notes only when you choose. Make a map from your notes, short notes, current affairs or files, with or without AI, in the order you want. On a news page: Choose text and Snip, then add it to any note."
+ "code": 17,
+ "name": "2.6",
+ "file": "Inkleaf-2.6.apk",
+ "size": 3652652,
+ "sha256": "20148764e3b93592fbd1cf94b1fed8846006077862dffa747ffac29c0c16b29c",
+ "news": "Find in Current affairs shows you the result first. Save it to a new note, a note you choose or Shortnotes, or discard it."
 }
