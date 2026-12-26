@@ -1,8 +1,8 @@
 {
- "code": 25,
- "name": "3.4",
- "file": "Inkleaf-3.4.apk",
- "size": 4314215,
- "sha256": "ba5140bdaa759dc6c0cadb301f81827cc27770a25ee93bbb4bf81ef8c483ccf0",
- "news": "Put the tools in your own order: hold an icon at the top right until it lifts, then drag it. It works in the split screen's row of tools too."
+ "code": 26,
+ "name": "3.5",
+ "file": "Inkleaf-3.5.apk",
+ "size": 4320835,
+ "sha256": "338f1d56a854d42c066ac14f3c8c592ced61f7a6eea7e061ab104991ab4a3c4b",
+ "news": "Mains in Personal Exams works again: you always get questions, with an AI or without, on any subject, topic or concept you choose. The row of tools now stays at the top of every tool, and Current affairs is a full screen."
 }
