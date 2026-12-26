@@ -1,8 +1,8 @@
 {
- "code": 29,
- "name": "3.8",
- "file": "Inkleaf-3.8.apk",
- "size": 4481489,
- "sha256": "a723e0e7399faa443ed898788cff79058ff123b53c2c06ca7a6f801b0c304d13",
- "news": "Type straight into the box on the map: the typing bar at the bottom is gone. Build maps from the keyboard: Tab, Enter and the arrows (F1 shows all keys). Ethics case studies of 2019 added, so every year from 2013 to 2026 is there."
+ "code": 30,
+ "name": "3.9",
+ "file": "Inkleaf-3.9.apk",
+ "size": 4487301,
+ "sha256": "0444a7eb10c61fad23b921da710cdb873fd44c6f0442e4c8043fb26a74adfbd0",
+ "news": "The running time can float over other apps: in a note open Timer and switch on Show the time over other apps, or tap Float in TimeTrack. Drag it anywhere, tap it for Pause, Open and Hide."
 }
