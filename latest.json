@@ -1,8 +1,8 @@
 {
- "code": 30,
- "name": "3.9",
- "file": "Inkleaf-3.9.apk",
- "size": 4487301,
- "sha256": "0444a7eb10c61fad23b921da710cdb873fd44c6f0442e4c8043fb26a74adfbd0",
- "news": "The running time can float over other apps: in a note open Timer and switch on Show the time over other apps, or tap Float in TimeTrack. Drag it anywhere, tap it for Pause, Open and Hide."
+ "code": 31,
+ "name": "4.0",
+ "file": "Inkleaf-4.0.apk",
+ "size": 4499262,
+ "sha256": "5b7b4e9c8df8ef14faf85f6ca995268257dbb36cacee3c4b82cbd032c79a2c6b",
+ "news": "Back goes one step at a time in every tool; swipe from the edge to go back, tap outside to close; a new handwriting page for mind maps; Shortnotes PDFs go to Pocket Pages"
 }
