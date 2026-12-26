@@ -1,8 +1,8 @@
 {
- "code": 15,
- "name": "2.4",
- "file": "Inkleaf-2.4.apk",
- "size": 3611083,
- "sha256": "9e6a1bf915f75f07be064001ec37671b4883cfa31015c3f76fb158139d12c5c9",
- "news": "Your Claude question maker opens beside Inkleaf in the tablet's split screen, from Personal Exams and from the split screen of a note."
+ "code": 16,
+ "name": "2.5",
+ "file": "Inkleaf-2.5.apk",
+ "size": 3651152,
+ "sha256": "65552e477998a08501a7dca6173bcd8aa0d9593fd311e558f62150308494b009",
+ "news": "Mind maps have a list of their own and go to your notes only when you choose. Make a map from your notes, short notes, current affairs or files, with or without AI, in the order you want. On a news page: Choose text and Snip, then add it to any note."
 }
