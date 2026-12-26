@@ -1,8 +1,8 @@
 {
- "code": 17,
- "name": "2.6",
- "file": "Inkleaf-2.6.apk",
- "size": 3652652,
- "sha256": "20148764e3b93592fbd1cf94b1fed8846006077862dffa747ffac29c0c16b29c",
- "news": "Find in Current affairs shows you the result first. Save it to a new note, a note you choose or Shortnotes, or discard it."
+ "code": 18,
+ "name": "2.7",
+ "file": "Inkleaf-2.7.apk",
+ "size": 3661076,
+ "sha256": "dc1b9408bebbdcc16526e6fadd69b66f52a61ad486b73ab0e2ee524fc7e578a9",
+ "news": "The toolbar docks to any side of the screen without covering the page. Choose which tools float. Edit options appear beside selected text. AI keys now have a second lock in the device's security hardware. The lock screen shows Inkleaf's logo."
 }
