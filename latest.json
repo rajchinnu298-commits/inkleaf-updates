@@ -1,8 +1,8 @@
 {
- "code": 27,
- "name": "3.6",
- "file": "Inkleaf-3.6.apk",
- "size": 4392589,
- "sha256": "d6da8aca33dcf1ea597265c6354251662d69f5233249bbe5b9be1f42598c8200",
- "news": "Mains: 1,033 real UPSC questions, GS I to IV of 2013 to 2026, by year, paper and topic. Add your own answer to each question from a Word, PDF or text file, or as photos of your paper. Google Gemini can read your handwriting and score it."
+ "code": 28,
+ "name": "3.7",
+ "file": "Inkleaf-3.7.apk",
+ "size": 4473617,
+ "sha256": "575ff9ec1896779636817db333e2d84a18ee4e6e34518ce0ad4af61fd52ba889",
+ "news": "Mains: a Previous year questions button with 2,016 real UPSC questions of 2013 to 2026: GS I to IV, Ethics case studies, Essay, and Sociology Paper 1 and 2. Choose the year, or a whole paper. Essays and case studies are now scored as what they are."
 }
