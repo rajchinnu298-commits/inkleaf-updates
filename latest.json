@@ -1,8 +1,8 @@
 {
- "code": 22,
- "name": "3.1",
- "file": "Inkleaf-3.1.apk",
- "size": 4058438,
- "sha256": "a4cfd8c77321313cc5cd730c66768bfef12ab5a23a9369a6a57b9c159e2656c2",
- "news": "Sign in with Google: notes, folders, maps, Shortnotes, Personal Exams, goals and tracked hours stay the same on all your devices. It needs a one-time setup, explained in Settings, Google account."
+ "code": 23,
+ "name": "3.2",
+ "file": "Inkleaf-3.2.apk",
+ "size": 4311879,
+ "sha256": "51b3e2cd864e15787e02c6c2b847b3f83f294bd640abc7a4454c5a59548fc503",
+ "news": "Pocket Pages is now a tool in Inkleaf: big PDFs made pocket-sized, several files at once. Current affairs opens beside your note in the split screen."
 }
