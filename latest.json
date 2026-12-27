@@ -1,8 +1,8 @@
 {
- "code": 31,
- "name": "4.0",
- "file": "Inkleaf-4.0.apk",
- "size": 4499262,
- "sha256": "5b7b4e9c8df8ef14faf85f6ca995268257dbb36cacee3c4b82cbd032c79a2c6b",
- "news": "Back goes one step at a time in every tool; swipe from the edge to go back, tap outside to close; a new handwriting page for mind maps; Shortnotes PDFs go to Pocket Pages"
+ "code": 32,
+ "name": "4.1",
+ "file": "Inkleaf-4.1.apk",
+ "size": 4501202,
+ "sha256": "3169f073787258b1eaab1fc0b30ba47e2b9278be1de67e9d30b4e3f99bb0896f",
+ "news": "Personal Exams: tap Attempt later to keep up to 3 unattempted tests in Tests, for 2 days each"
 }
