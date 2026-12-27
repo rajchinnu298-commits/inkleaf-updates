@@ -1,8 +1,8 @@
 {
- "code": 32,
- "name": "4.1",
- "file": "Inkleaf-4.1.apk",
- "size": 4501202,
- "sha256": "3169f073787258b1eaab1fc0b30ba47e2b9278be1de67e9d30b4e3f99bb0896f",
- "news": "Personal Exams: tap Attempt later to keep up to 3 unattempted tests in Tests, for 2 days each"
+ "code": 33,
+ "name": "4.2",
+ "file": "Inkleaf-4.2.apk",
+ "size": 4504258,
+ "sha256": "90793227254b606fbe5f945bc43c65e2a419d08252dfaa770ede0a494a03934e",
+ "news": "Backup files from another device are recognised: open them from Files or a chat, or use Settings, Restore backup. All sources and unfinished sets now come back"
 }
