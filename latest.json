@@ -1,8 +1,8 @@
 {
- "code": 33,
- "name": "4.2",
- "file": "Inkleaf-4.2.apk",
- "size": 4504258,
- "sha256": "90793227254b606fbe5f945bc43c65e2a419d08252dfaa770ede0a494a03934e",
- "news": "Backup files from another device are recognised: open them from Files or a chat, or use Settings, Restore backup. All sources and unfinished sets now come back"
+ "code": 34,
+ "name": "4.3",
+ "file": "Inkleaf-4.3.apk",
+ "size": 4507714,
+ "sha256": "4884545b9943d372ca47981ff67be04a5bcbc4cc396d50a202c5648061d7d83d",
+ "news": "Handwriting follows the pen more closely: ink is drawn slightly ahead of the pen, quick strokes no longer wait for each other, and the screen runs at its fastest while you draw"
 }
