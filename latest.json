@@ -1,8 +1,8 @@
 {
- "code": 45,
- "name": "5.3",
- "file": "Inkleaf-5.3.apk",
- "size": 4699273,
- "sha256": "65288acfa7c5f96c0a421d968107cceb0254bf5cc23283cb3ebfcc2a1a66edb8",
- "news": "Scrolling in notes: choose Up and down or Sideways in Page settings. Two daily notifications, each at the time you choose: your goals, and new headlines from your news sources. Find them in Settings, Notifications."
+ "code": 46,
+ "name": "5.4",
+ "file": "Inkleaf-5.4.apk",
+ "size": 4701257,
+ "sha256": "62c13f51f17c92a494fb31156e047a1f4e5a8e820a56f98e812cd2da013828be",
+ "news": "One-tap updating is back: from the next version on, Inkleaf downloads and checks its own updates, and Android installs them. The browser stays as a second way."
 }
