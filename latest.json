@@ -1,8 +1,8 @@
 {
- "code": 44,
- "name": "5.2.1",
- "file": "Inkleaf-5.2.1.apk",
- "size": 4689177,
- "sha256": "36a78957e2c26b6bf1bfad05cd57cc125113b853b9e3d90412b0997f8b145458",
- "news": "Mind map: the tick mark beside a box is gone. Press Enter twice to finish the text and complete the box. One Enter still starts a new line."
+ "code": 45,
+ "name": "5.3",
+ "file": "Inkleaf-5.3.apk",
+ "size": 4699273,
+ "sha256": "65288acfa7c5f96c0a421d968107cceb0254bf5cc23283cb3ebfcc2a1a66edb8",
+ "news": "Scrolling in notes: choose Up and down or Sideways in Page settings. Two daily notifications, each at the time you choose: your goals, and new headlines from your news sources. Find them in Settings, Notifications."
 }
