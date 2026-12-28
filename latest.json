@@ -1,8 +1,8 @@
 {
- "code": 34,
- "name": "4.3",
- "file": "Inkleaf-4.3.apk",
- "size": 4507714,
- "sha256": "4884545b9943d372ca47981ff67be04a5bcbc4cc396d50a202c5648061d7d83d",
- "news": "Handwriting follows the pen more closely: ink is drawn slightly ahead of the pen, quick strokes no longer wait for each other, and the screen runs at its fastest while you draw"
+ "code": 35,
+ "name": "4.4",
+ "file": "Inkleaf-4.4.apk",
+ "size": 4508922,
+ "sha256": "69d4bcb5cdeb8904fd38b41f6dd66e21f1f5963375555fa26b781b3641f1cf6a",
+ "news": "Lock edges while writing: in drawing mode, touching the edge of the screen no longer goes back or home, also in split screen. Turn it off in Settings or the menu of a note. The ink also follows the pen a little closer"
 }
