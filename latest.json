@@ -1,8 +1,8 @@
 {
- "code": 46,
- "name": "5.4",
- "file": "Inkleaf-5.4.apk",
- "size": 4701257,
- "sha256": "62c13f51f17c92a494fb31156e047a1f4e5a8e820a56f98e812cd2da013828be",
- "news": "One-tap updating is back: from the next version on, Inkleaf downloads and checks its own updates, and Android installs them. The browser stays as a second way."
+ "code": 47,
+ "name": "5.5",
+ "file": "Inkleaf-5.5.apk",
+ "size": 4707251,
+ "sha256": "f9e88262b3a060febb3942ce708edf3907fb144f37e293bf36a32478fb4e7a43",
+ "news": "Personal Exams: 30 polity questions in the EPFO pattern, as one timed test with step-by-step solutions. Prelims > EPFO pattern: Polity."
 }
