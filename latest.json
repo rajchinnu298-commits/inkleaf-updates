@@ -1,8 +1,8 @@
 {
- "code": 37,
- "name": "4.6",
- "file": "Inkleaf-4.6.apk",
- "size": 4513742,
- "sha256": "d6c6fda83e3e587e47b34a96ee5e87d5242c97c102961a53490038059db82e05",
- "news": "The pen follows your pace: the ink keeps closer to the pen in slow and normal writing, and holds back when you write fast, turn or stop. The original pen is still there: in a note, the menu, then Pen"
+ "code": 38,
+ "name": "4.7",
+ "file": "Inkleaf-4.7.apk",
+ "size": 4517914,
+ "sha256": "e5a40bc035f4506f806add17704db6ed3b5036fb85e9a00b1d05081dee7a22c2",
+ "news": "TimeTrack beside your notes on the home screen (turn it off in Settings), and from any tool: Split screen, then Notes, to open a note beside it"
 }
