@@ -1,8 +1,8 @@
 {
- "code": 49,
- "name": "5.7",
- "file": "Inkleaf-5.7.apk",
- "size": 4720513,
- "sha256": "df652fe894c6e448a64d465eee7ba1928f66bce771b75d46d525110ad1dd0c1a",
- "news": "New Home screen: goals, then every tool as a colourful tile, then your notes. Hold a tile and slide it into your own order, or show them in one sliding row. Selecting text no longer opens the keyboard, and Copy, Cut, Paste and Select all are right beside the words. In Current affairs and Snap, draw along words to pick them like a highlighter. The tools in TimeTrack can be slid too. Personal Exams: 60 new questions in the EPFO pattern, on maths and reasoning and on recent events."
+ "code": 50,
+ "name": "5.8",
+ "file": "Inkleaf-5.8.apk",
+ "size": 4724453,
+ "sha256": "bd37fc6fd21cf50c8c0f3c5a396d64bf5576a4f015e834e78107b789fe7122bc",
+ "news": "The Claude question maker now opens inside Inkleaf, in Personal Exams. Tap Open the question maker, sign in once with your email, and bring the finished set straight into your exam with one tap. It uses your own Claude plan, with no key and no separate bill."
 }
