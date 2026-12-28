@@ -1,8 +1,8 @@
 {
- "code": 40,
- "name": "4.9",
- "file": "Inkleaf-4.9.apk",
- "size": 4551888,
- "sha256": "220fb28d9966af50b4c504af13add7a547c6d88e318fee255679b3c4e3f8f673",
- "news": "The TimeTrack box now stands in the middle of the right side, the tools have the full top row again, and nothing in the box is cut off."
+ "code": 41,
+ "name": "5.0",
+ "file": "Inkleaf-5.0.apk",
+ "size": 4667186,
+ "sha256": "f97a7879d362640a2bd1f19ba9bc56690b8e9a5b904983bd006e81f28b543ac5",
+ "news": "Syllabus: how often UPSC asked every topic since 2013, beside what you have done on it, and what to study next. A floating pen with its colours and thickness right below it, and colours on the toolbar. Lock the zoom: two fingers only slide the page. Current affairs show their topic. After a test, weak topics lead to their past questions. PDFs go from the reader to Personal Exams and Pocket Pages. Settings stays last among the tools."
 }
