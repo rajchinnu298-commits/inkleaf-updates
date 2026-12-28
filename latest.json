@@ -1,8 +1,8 @@
 {
- "code": 35,
- "name": "4.4",
- "file": "Inkleaf-4.4.apk",
- "size": 4508922,
- "sha256": "69d4bcb5cdeb8904fd38b41f6dd66e21f1f5963375555fa26b781b3641f1cf6a",
- "news": "Lock edges while writing: in drawing mode, touching the edge of the screen no longer goes back or home, also in split screen. Turn it off in Settings or the menu of a note. The ink also follows the pen a little closer"
+ "code": 36,
+ "name": "4.5",
+ "file": "Inkleaf-4.5.apk",
+ "size": 4512698,
+ "sha256": "47b38eaec7c2fc82396c65f6099f26b85dac831ce115f6801adcb73cfe8b386a",
+ "news": "The original pen is back: ink is no longer drawn ahead of the pen. Two tools side by side without opening a note: tap the split button at the end of the row of tools"
 }
