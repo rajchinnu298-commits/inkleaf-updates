@@ -1,8 +1,8 @@
 {
- "code": 41,
- "name": "5.0",
- "file": "Inkleaf-5.0.apk",
- "size": 4667186,
- "sha256": "f97a7879d362640a2bd1f19ba9bc56690b8e9a5b904983bd006e81f28b543ac5",
- "news": "Syllabus: how often UPSC asked every topic since 2013, beside what you have done on it, and what to study next. A floating pen with its colours and thickness right below it, and colours on the toolbar. Lock the zoom: two fingers only slide the page. Current affairs show their topic. After a test, weak topics lead to their past questions. PDFs go from the reader to Personal Exams and Pocket Pages. Settings stays last among the tools."
+ "code": 43,
+ "name": "5.2",
+ "file": "Inkleaf-5.2.apk",
+ "size": 4688805,
+ "sha256": "33feb3bb915b3da1e99f61914d9b024a9f06a90b13bae2d37650a49ffcf748e7",
+ "news": "Solutions step by step for Prelims, CSAT and Mains. Any test as a PDF with its solutions. Your TimeTrack hours beside your marks in Tests, with what is left to complete and what to do next. Inkleaf now asks for fewer permissions: the floating timer stays inside Inkleaf, and later updates are downloaded by your browser."
 }
