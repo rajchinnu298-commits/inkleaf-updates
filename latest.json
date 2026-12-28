@@ -1,8 +1,8 @@
 {
- "code": 36,
- "name": "4.5",
- "file": "Inkleaf-4.5.apk",
- "size": 4512698,
- "sha256": "47b38eaec7c2fc82396c65f6099f26b85dac831ce115f6801adcb73cfe8b386a",
- "news": "The original pen is back: ink is no longer drawn ahead of the pen. Two tools side by side without opening a note: tap the split button at the end of the row of tools"
+ "code": 37,
+ "name": "4.6",
+ "file": "Inkleaf-4.6.apk",
+ "size": 4513742,
+ "sha256": "d6c6fda83e3e587e47b34a96ee5e87d5242c97c102961a53490038059db82e05",
+ "news": "The pen follows your pace: the ink keeps closer to the pen in slow and normal writing, and holds back when you write fast, turn or stop. The original pen is still there: in a note, the menu, then Pen"
 }
