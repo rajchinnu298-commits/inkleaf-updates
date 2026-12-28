@@ -1,8 +1,8 @@
 {
- "code": 39,
- "name": "4.8",
- "file": "Inkleaf-4.8.apk",
- "size": 4551384,
- "sha256": "7a47829eaa73e9e5f11bb5ebd4a14205c34179b3d74dc785160117bfa4b276f1",
- "news": "TimeTrack is now a compact rounded box on the first screen: your day, a quick start with topic and goal, your goals and the week. New PDF reader. Snap works in every tool. Name a PDF when you write on it, send Pocket Pages PDFs to Shortnotes, and rename notes. Much less battery use while a timer runs."
+ "code": 40,
+ "name": "4.9",
+ "file": "Inkleaf-4.9.apk",
+ "size": 4551888,
+ "sha256": "220fb28d9966af50b4c504af13add7a547c6d88e318fee255679b3c4e3f8f673",
+ "news": "The TimeTrack box now stands in the middle of the right side, the tools have the full top row again, and nothing in the box is cut off."
 }
