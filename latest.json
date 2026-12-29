@@ -1,8 +1,8 @@
 {
- "code": 52,
- "name": "6.0",
- "file": "Inkleaf-6.0.apk",
- "size": 4729381,
- "sha256": "1c33b5787dd4013f23e85a79fc8a7bab450dfd6a6219b8176bafe1923239d68d",
- "news": "A fix for the Claude question maker inside Personal Exams: parts of Claude's page were blocked by mistake. If the page can't open, it now says why, with a button to open it in the browser instead."
+ "code": 53,
+ "name": "6.1",
+ "file": "Inkleaf-6.1.apk",
+ "size": 4730145,
+ "sha256": "f338241f614749e509375851c69fa6cdafc781f53b40d280d3a4135f02274bff",
+ "news": "Zoom lock in one tap: a padlock beside the zoom number at the top of a note. When it's on, pinching no longer zooms in or out while you write, and two fingers still slide the page. The exam rough sheet has one too."
 }
