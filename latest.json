@@ -1,8 +1,8 @@
 {
- "code": 53,
- "name": "6.1",
- "file": "Inkleaf-6.1.apk",
- "size": 4730145,
- "sha256": "f338241f614749e509375851c69fa6cdafc781f53b40d280d3a4135f02274bff",
- "news": "Zoom lock in one tap: a padlock beside the zoom number at the top of a note. When it's on, pinching no longer zooms in or out while you write, and two fingers still slide the page. The exam rough sheet has one too."
+ "code": 54,
+ "name": "6.2",
+ "file": "Inkleaf-6.2.apk",
+ "size": 4730925,
+ "sha256": "8bb29827ce7479f719858641ebee92594df75b5d015b5181c11a5f0d6732b04b",
+ "news": "Three new pens: a brush pen that goes from thin to broad as you press, a calligraphy pen with a flat nib, and a fineliner with an even line. Tap the pen in the floating pen box to choose. If you use Inkleaf on more than one device, update them all before moving notes across."
 }
