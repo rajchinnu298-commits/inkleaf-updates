@@ -1,8 +1,8 @@
 {
- "code": 50,
- "name": "5.8",
- "file": "Inkleaf-5.8.apk",
- "size": 4724453,
- "sha256": "bd37fc6fd21cf50c8c0f3c5a396d64bf5576a4f015e834e78107b789fe7122bc",
- "news": "The Claude question maker now opens inside Inkleaf, in Personal Exams. Tap Open the question maker, sign in once with your email, and bring the finished set straight into your exam with one tap. It uses your own Claude plan, with no key and no separate bill."
+ "code": 51,
+ "name": "5.9",
+ "file": "Inkleaf-5.9.apk",
+ "size": 4729161,
+ "sha256": "af95ffb1b85769a78530d085670bc72b2aee3711d498471315d0b9a8075ca18e",
+ "news": "A rough sheet for exams. In Personal Exams it opens on the right side when you start, with the same pen as your notes, an eraser, undo and three inks. Drag the line to resize it, or close it and bring it back with the Rough sheet button. It stays with the test, so you can check your working after you submit, or save it as a note."
 }
