@@ -1,8 +1,8 @@
 {
- "code": 56,
- "name": "6.4",
- "file": "Inkleaf-6.4.apk",
- "size": 4753558,
- "sha256": "be65ba93b987b46d9ea6c83ce268fd27ddcf5a3e83662d83a99dc55c5a7ead74",
- "news": "Big mind maps go into notes as one readable page for each main branch. Tall PDFs keep their shape. Share a note as PDF from its menu."
+ "code": 59,
+ "name": "6.7",
+ "file": "Inkleaf-6.7.apk",
+ "size": 4765870,
+ "sha256": "d46fda2918fe356c580f6bf59dd7e5030d97eb7461a07a822013b17978c189a9",
+ "news": "Notes can lie open like a book: two pages side by side, and the back of each sheet is the next page. Or pages open upwards, like a pad (Page settings, Pages). Current affairs keeps searches, releases and opened pages for 3 days and asks the sources less often. Goals are full cards on Home. A copy of Inkleaf that someone changed no longer opens."
 }
