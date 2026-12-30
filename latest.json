@@ -1,8 +1,8 @@
 {
- "code": 59,
- "name": "6.7",
- "file": "Inkleaf-6.7.apk",
- "size": 4765870,
- "sha256": "d46fda2918fe356c580f6bf59dd7e5030d97eb7461a07a822013b17978c189a9",
- "news": "Notes can lie open like a book: two pages side by side, and the back of each sheet is the next page. Or pages open upwards, like a pad (Page settings, Pages). Current affairs keeps searches, releases and opened pages for 3 days and asks the sources less often. Goals are full cards on Home. A copy of Inkleaf that someone changed no longer opens."
+ "code": 60,
+ "name": "6.8",
+ "file": "Inkleaf-6.8.apk",
+ "size": 4772174,
+ "sha256": "332f6b07f3ddb809b9fbc790f05d3acf9739a8968968386c985d17dcaefd6635",
+ "news": "Print a note from its menu: on one side, on both sides like a book, or as a booklet to fold and staple, with a preview. Printers that print one side only can do the fronts first and then the backs. The same pages can be shared as a PDF for a print shop."
 }
