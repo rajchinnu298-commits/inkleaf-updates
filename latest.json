@@ -1,8 +1,8 @@
 {
- "code": 63,
- "name": "7.1",
- "file": "Inkleaf-7.1.apk",
- "size": 10691538,
- "sha256": "eee1b115cd579895dd7c268ae777fbddf042c679a1e552a3e0522db79c356a85",
- "news": "New Atlas tool: a terrain map of India and the world that works offline. Find places, practise, draw, see old kingdoms on today's map, true sizes of countries, and look ahead. Themes for rivers, parks, tiger reserves, temples, dams, ports, minerals, pipelines and more. Notes open at once after Syllabus, even with hundreds of notes."
+ "code": 64,
+ "name": "7.2",
+ "file": "Inkleaf-7.2.apk",
+ "size": 10703714,
+ "sha256": "e8a5d5d62a9f5f43e61c9d25ea6dc51b5adb25b459f9542f47ce259579eda18b",
+ "news": "Atlas fixed: no more flicker, blurred terrain or black flashes, and all buttons show in Split screen. New Rivers button: 160 rivers of India and nearby with their tributaries, bank by bank, and a quiz."
 }
