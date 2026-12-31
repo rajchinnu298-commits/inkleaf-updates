@@ -1,8 +1,8 @@
 {
- "code": 62,
- "name": "7.0",
- "file": "Inkleaf-7.0.apk",
- "size": 4923181,
- "sha256": "4ffad07b8740049afb776093628bb24df9b64583d7c272ae403a1701aec468a7",
- "news": "New Home screen: every tool is a card that shows where you are, with your notes right below. What happens next? now has 2,550 consequence chains in 20 contexts."
+ "code": 63,
+ "name": "7.1",
+ "file": "Inkleaf-7.1.apk",
+ "size": 10691538,
+ "sha256": "eee1b115cd579895dd7c268ae777fbddf042c679a1e552a3e0522db79c356a85",
+ "news": "New Atlas tool: a terrain map of India and the world that works offline. Find places, practise, draw, see old kingdoms on today's map, true sizes of countries, and look ahead. Themes for rivers, parks, tiger reserves, temples, dams, ports, minerals, pipelines and more. Notes open at once after Syllabus, even with hundreds of notes."
 }
