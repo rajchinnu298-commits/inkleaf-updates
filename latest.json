@@ -1,8 +1,8 @@
 {
- "code": 69,
- "name": "7.7",
- "file": "Inkleaf-7.7.apk",
- "size": 26699651,
- "sha256": "3a4968b9cfbabfd3ac0d2519cbc8c8ddb928ceacb37db413a28946f3c3fbdb49",
- "news": "Maps: search a category (solar hubs, Jyotirlingas, volcanoes, dams in Kerala) and its places appear. About 400 new islands, deserts, lakes, mountains, volcanoes and more, with their types. Country borders in black, state borders in red."
+ "code": 70,
+ "name": "7.8",
+ "file": "Inkleaf-7.8.apk",
+ "size": 26711579,
+ "sha256": "4fce01645a6e869d45d5baa27012bbfc09371ec5628d27cefcfc94aa66fff284",
+ "news": "Maps: choose several features at once (Themes, Choose several), with soils or climates behind them. National parks: all 110 of India and 61 parks and reserves of the world, by type and state."
 }
