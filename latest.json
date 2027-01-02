@@ -1,8 +1,8 @@
 {
- "code": 67,
- "name": "7.5",
- "file": "Inkleaf-7.5.apk",
- "size": 26513197,
- "sha256": "aba25a3055c21db0715221d1d6290792f596876393965e74e0ff7c7e4e74db10",
- "news": "Maps: sharper offline terrain, saving satellite pictures for offline, all 103 Ramsar wetlands of India, photos and details when you tap a place, UNESCO and other recognition, and the blank map in Practise is fixed."
+ "code": 68,
+ "name": "7.6",
+ "file": "Inkleaf-7.6.apk",
+ "size": 26659819,
+ "sha256": "5bde1001535483a0d2397a26a649693f1afd0d707c4188aa89d5af8d34069671",
+ "news": "Maps: photos of 2,331 places come straight to the card. Tap a soil or climate to see only its regions, with states and countries. New: latitudes, longitudes, pressure belts, winds and the polar vortex."
 }
