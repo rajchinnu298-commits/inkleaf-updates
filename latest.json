@@ -1,8 +1,8 @@
 {
- "code": 66,
- "name": "7.4",
- "file": "Inkleaf-7.4.apk",
- "size": 11293805,
- "sha256": "19277275d806976ba5cc6415d8fb17df78608274fa9e805475d3c914e1106c72",
- "news": "Maps: satellite pictures, sharper terrain and Google Earth. Old and new city names together. Climate zones and soils of India and the world with their crops and livestock. New places: industry, power plants, chips, defence, quantum, ISRO, IITs, IIMs, tunnels, bridges, Harappan sites, caves, art, tourism, birds, volcanoes, crops and minerals."
+ "code": 67,
+ "name": "7.5",
+ "file": "Inkleaf-7.5.apk",
+ "size": 26513197,
+ "sha256": "aba25a3055c21db0715221d1d6290792f596876393965e74e0ff7c7e4e74db10",
+ "news": "Maps: sharper offline terrain, saving satellite pictures for offline, all 103 Ramsar wetlands of India, photos and details when you tap a place, UNESCO and other recognition, and the blank map in Practise is fixed."
 }
